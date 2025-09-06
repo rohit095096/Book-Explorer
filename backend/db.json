@@ -1,0 +1,112 @@
+{
+  "books": [
+    {
+      "id": 1,
+      "title": "Intro to JavaScript Patterns",
+      "price": 29.99,
+      "availability": true,
+      "rating": 4,
+      "detailUrl": "https://books.toscrape.com/catalogue/intro-to-js_1/index.html",
+      "thumbUrl": "https://via.placeholder.com/200x300?text=Book+1"
+    },
+    {
+      "id": 2,
+      "title": "Mastering CSS Layouts",
+      "price": 24.5,
+      "availability": true,
+      "rating": 5,
+      "detailUrl": "https://books.toscrape.com/catalogue/mastering-css_2/index.html",
+      "thumbUrl": "https://via.placeholder.com/200x300?text=Book+2"
+    },
+    {
+      "id": 3,
+      "title": "Python for Data Science",
+      "price": 35.0,
+      "availability": false,
+      "rating": 5,
+      "detailUrl": "https://books.toscrape.com/catalogue/python-data_3/index.html",
+      "thumbUrl": "https://via.placeholder.com/200x300?text=Book+3"
+    },
+    {
+      "id": 4,
+      "title": "Learning React",
+      "price": 27.75,
+      "availability": true,
+      "rating": 4,
+      "detailUrl": "https://books.toscrape.com/catalogue/learning-react_4/index.html",
+      "thumbUrl": "https://via.placeholder.com/200x300?text=Book+4"
+    },
+    {
+      "id": 5,
+      "title": "Deep Dive into Node.js",
+      "price": 31.2,
+      "availability": true,
+      "rating": 3,
+      "detailUrl": "https://books.toscrape.com/catalogue/deep-node_5/index.html",
+      "thumbUrl": "https://via.placeholder.com/200x300?text=Book+5"
+    },
+    {
+      "id": 6,
+      "title": "Algorithms and Data Structures",
+      "price": 40.0,
+      "availability": false,
+      "rating": 5,
+      "detailUrl": "https://books.toscrape.com/catalogue/algorithms_6/index.html",
+      "thumbUrl": "https://via.placeholder.com/200x300?text=Book+6"
+    },
+    {
+      "id": 7,
+      "title": "Design Systems",
+      "price": 21.0,
+      "availability": true,
+      "rating": 4,
+      "detailUrl": "https://books.toscrape.com/catalogue/design-sys_7/index.html",
+      "thumbUrl": "https://via.placeholder.com/200x300?text=Book+7"
+    },
+    {
+      "id": 8,
+      "title": "Practical Machine Learning",
+      "price": 38.5,
+      "availability": true,
+      "rating": 5,
+      "detailUrl": "https://books.toscrape.com/catalogue/practical-ml_8/index.html",
+      "thumbUrl": "https://via.placeholder.com/200x300?text=Book+8"
+    },
+    {
+      "id": 9,
+      "title": "Databases Explained",
+      "price": 18.9,
+      "availability": true,
+      "rating": 3,
+      "detailUrl": "https://books.toscrape.com/catalogue/databases_9/index.html",
+      "thumbUrl": "https://via.placeholder.com/200x300?text=Book+9"
+    },
+    {
+      "id": 10,
+      "title": "Web Performance Optimization",
+      "price": 26.0,
+      "availability": false,
+      "rating": 4,
+      "detailUrl": "https://books.toscrape.com/catalogue/perf_10/index.html",
+      "thumbUrl": "https://via.placeholder.com/200x300?text=Book+10"
+    },
+    {
+      "id": 11,
+      "title": "Intro to Computer Networks",
+      "price": 22.99,
+      "availability": true,
+      "rating": 2,
+      "detailUrl": "https://books.toscrape.com/catalogue/networks_11/index.html",
+      "thumbUrl": "https://via.placeholder.com/200x300?text=Book+11"
+    },
+    {
+      "id": 12,
+      "title": "Practical DevOps",
+      "price": 33.25,
+      "availability": true,
+      "rating": 4,
+      "detailUrl": "https://books.toscrape.com/catalogue/devops_12/index.html",
+      "thumbUrl": "https://via.placeholder.com/200x300?text=Book+12"
+    }
+  ]
+}
